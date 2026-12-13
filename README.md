@@ -24,6 +24,32 @@ More information about the dataset structure and acquisition protocol can be fou
 
 ---
 
+## Key Results
+
+Our hybrid, multi-timescale architectures improve the accuracy–efficiency
+trade-off in continuous wrist sEMG decoding, enabling real-time inference
+on resource-constrained wearable devices.
+
+| Metric | Result |
+|:---|:---|
+| Decoding accuracy | **Outperforms transformer SoTA** |
+| Computational cost | Up to **5,000× fewer MACs** |
+| Model size | **>90% fewer parameters** |
+| Inference latency | **35 ms** (48 ms real-time budget) |
+| Power consumption | **~140 mW** during inference |
+| Hardware deployment | STM32-H7 and STM32-N6 |
+| Generalization | Zero-shot and user-specific decoding |
+
+Computational cost and model size are compared against transformer
+baselines. Latency and power measurements refer to the STM32-H7
+deployment.
+
+See the [paper](https://www.sciencedirect.com/science/article/pii/S1746809426017696)
+for detailed benchmarks, architectural ablations and hardware measurements.
+
+---
+
+
 ## Setup
 
 Clone the repository:
