@@ -1,6 +1,6 @@
 # hybrid-networks-emg2qwerty
 
-This repository accompanies the experiments and models presented in our paper: **“Hybrid, two-stage neural networks optimize the accuracy vs. computational cost trade-off in sEMG decoding”**.
+This repository accompanies the experiments and models presented in our paper: **“Efficient sEMG decoding with hybrid, multi-timescale neural networks”**.
 
 This work investigates how computationally efficient neural architectures can enable real-time decoding of surface electromyography (sEMG) signals, enabling the inference of fine-grained, naturalistic motor behaviors. We introduce two state-space–model–based approaches:
 - a homogeneous SSM based on the S4D core model;
