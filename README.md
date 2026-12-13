@@ -132,4 +132,16 @@ wandb login
 ---
 
 
+### Cite
+If you find the code in this repository useful, please cite:
 
+```bibtex
+@article{ortone2026efficient,
+  title={Efficient sEMG decoding with hybrid, multi-timescale neural networks},
+  author={Ortone, Andrea and Fabre, Maxime and Massa, Riccardo and Mazzoni, Alberto and Desoli, Giuseppe and Oddo, Calogero Maria and Neftci, Emre},
+  journal={Biomedical Signal Processing and Control},
+  volume={128},
+  pages={111215},
+  year={2026},
+  publisher={Elsevier}
+}
